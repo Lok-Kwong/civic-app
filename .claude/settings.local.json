@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /tmp/civic-design)",
+      "Bash(cp 'C:\\\\Users\\\\lok_k\\\\.claude\\\\projects\\\\c--Users-lok-k-Documents-VS-Code-civic-app\\\\a440c098-18bb-4ae4-80c8-ca8f995caf4f\\\\tool-results\\\\webfetch-1779140272378-lpz0wv.bin' /tmp/civic-design/design.tar.gz)",
+      "Read(//tmp/**)",
+      "Bash(tar -xzf design.tar.gz)",
+      "Bash(npm --version)",
+      "Bash(node -e ' *)",
+      "Bash(cygpath -w /tmp/civic-design/civic-app/project/ga-counties-paths.js)"
+    ]
+  }
+}
