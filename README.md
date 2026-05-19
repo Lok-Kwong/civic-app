@@ -2,6 +2,13 @@
 
 Gen-Z civic engagement app built from the Claude Design prototype (`Civic.html`).
 
+# TODO 
+Firebase setup
+User auth
+Storing county and zip code data
+Grabbing facts and info for local county bills + amendments through a 3rd party?
+Grab list of representatives for a county 
+
 ## Run
 
 ```bash

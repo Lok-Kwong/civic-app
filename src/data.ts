@@ -2,40 +2,38 @@ export type CountyMeta = {
   id: string;
   name: string;
   seat: string;
-  col?: number;
-  row?: number;
   district: number | string;
   region: 'NW' | 'NE' | 'N' | 'METRO' | 'C' | 'E' | 'W' | 'SW' | 'S' | 'SE' | 'NONE';
 };
 
 export const GA_COUNTIES: CountyMeta[] = [
-  { id: 'dade', name: 'Dade', seat: 'Trenton', col: 1, row: 0, district: 14, region: 'NW' },
-  { id: 'catoosa', name: 'Catoosa', seat: 'Ringgold', col: 2, row: 0, district: 14, region: 'NW' },
-  { id: 'fannin', name: 'Fannin', seat: 'Blue Ridge', col: 4, row: 0, district: 9, region: 'NE' },
-  { id: 'union', name: 'Union', seat: 'Blairsville', col: 5, row: 0, district: 9, region: 'NE' },
-  { id: 'rabun', name: 'Rabun', seat: 'Clayton', col: 7, row: 0, district: 9, region: 'NE' },
-  { id: 'whitfield', name: 'Whitfield', seat: 'Dalton', col: 2, row: 1, district: 14, region: 'NW' },
-  { id: 'pickens', name: 'Pickens', seat: 'Jasper', col: 3, row: 1, district: 11, region: 'N' },
-  { id: 'hall', name: 'Hall', seat: 'Gainesville', col: 5, row: 1, district: 9, region: 'NE' },
-  { id: 'floyd', name: 'Floyd', seat: 'Rome', col: 1, row: 2, district: 14, region: 'NW' },
-  { id: 'cherokee', name: 'Cherokee', seat: 'Canton', col: 3, row: 2, district: 11, region: 'N' },
-  { id: 'forsyth', name: 'Forsyth', seat: 'Cumming', col: 4, row: 2, district: 6, region: 'N' },
-  { id: 'clarke', name: 'Clarke', seat: 'Athens', col: 6, row: 2, district: 10, region: 'NE' },
-  { id: 'cobb', name: 'Cobb', seat: 'Marietta', col: 2, row: 3, district: 11, region: 'METRO' },
-  { id: 'fulton', name: 'Fulton', seat: 'Atlanta', col: 3, row: 3, district: 5, region: 'METRO' },
-  { id: 'gwinnett', name: 'Gwinnett', seat: 'Lawrenceville', col: 4, row: 3, district: 4, region: 'METRO' },
-  { id: 'dekalb', name: 'DeKalb', seat: 'Decatur', col: 5, row: 3, district: 5, region: 'METRO' },
-  { id: 'clayton', name: 'Clayton', seat: 'Jonesboro', col: 3, row: 4, district: 13, region: 'METRO' },
-  { id: 'henry', name: 'Henry', seat: 'McDonough', col: 4, row: 4, district: 13, region: 'METRO' },
-  { id: 'columbia', name: 'Columbia', seat: 'Evans', col: 8, row: 3, district: 12, region: 'E' },
-  { id: 'richmond', name: 'Richmond', seat: 'Augusta', col: 8, row: 4, district: 12, region: 'E' },
-  { id: 'muscogee', name: 'Muscogee', seat: 'Columbus', col: 1, row: 5, district: 3, region: 'W' },
-  { id: 'bibb', name: 'Bibb', seat: 'Macon', col: 5, row: 5, district: 2, region: 'C' },
-  { id: 'houston', name: 'Houston', seat: 'Warner Robins', col: 5, row: 6, district: 8, region: 'C' },
-  { id: 'dougherty', name: 'Dougherty', seat: 'Albany', col: 3, row: 7, district: 2, region: 'SW' },
-  { id: 'lowndes', name: 'Lowndes', seat: 'Valdosta', col: 5, row: 8, district: 8, region: 'S' },
-  { id: 'chatham', name: 'Chatham', seat: 'Savannah', col: 8, row: 6, district: 1, region: 'SE' },
-  { id: 'glynn', name: 'Glynn', seat: 'Brunswick', col: 8, row: 8, district: 1, region: 'SE' },
+  { id: 'dade', name: 'Dade', seat: 'Trenton', district: 14, region: 'NW' },
+  { id: 'catoosa', name: 'Catoosa', seat: 'Ringgold', district: 14, region: 'NW' },
+  { id: 'fannin', name: 'Fannin', seat: 'Blue Ridge', district: 9, region: 'NE' },
+  { id: 'union', name: 'Union', seat: 'Blairsville', district: 9, region: 'NE' },
+  { id: 'rabun', name: 'Rabun', seat: 'Clayton', district: 9, region: 'NE' },
+  { id: 'whitfield', name: 'Whitfield', seat: 'Dalton', district: 14, region: 'NW' },
+  { id: 'pickens', name: 'Pickens', seat: 'Jasper', district: 11, region: 'N' },
+  { id: 'hall', name: 'Hall', seat: 'Gainesville', district: 9, region: 'NE' },
+  { id: 'floyd', name: 'Floyd', seat: 'Rome', district: 14, region: 'NW' },
+  { id: 'cherokee', name: 'Cherokee', seat: 'Canton', district: 11, region: 'N' },
+  { id: 'forsyth', name: 'Forsyth', seat: 'Cumming', district: 6, region: 'N' },
+  { id: 'clarke', name: 'Clarke', seat: 'Athens', district: 10, region: 'NE' },
+  { id: 'cobb', name: 'Cobb', seat: 'Marietta', district: 11, region: 'METRO' },
+  { id: 'fulton', name: 'Fulton', seat: 'Atlanta', district: 5, region: 'METRO' },
+  { id: 'gwinnett', name: 'Gwinnett', seat: 'Lawrenceville', district: 4, region: 'METRO' },
+  { id: 'dekalb', name: 'DeKalb', seat: 'Decatur', district: 5, region: 'METRO' },
+  { id: 'clayton', name: 'Clayton', seat: 'Jonesboro', district: 13, region: 'METRO' },
+  { id: 'henry', name: 'Henry', seat: 'McDonough', district: 13, region: 'METRO' },
+  { id: 'columbia', name: 'Columbia', seat: 'Evans', district: 12, region: 'E' },
+  { id: 'richmond', name: 'Richmond', seat: 'Augusta', district: 12, region: 'E' },
+  { id: 'muscogee', name: 'Muscogee', seat: 'Columbus', district: 3, region: 'W' },
+  { id: 'bibb', name: 'Bibb', seat: 'Macon', district: 2, region: 'C' },
+  { id: 'houston', name: 'Houston', seat: 'Warner Robins', district: 8, region: 'C' },
+  { id: 'dougherty', name: 'Dougherty', seat: 'Albany', district: 2, region: 'SW' },
+  { id: 'lowndes', name: 'Lowndes', seat: 'Valdosta', district: 8, region: 'S' },
+  { id: 'chatham', name: 'Chatham', seat: 'Savannah', district: 1, region: 'SE' },
+  { id: 'glynn', name: 'Glynn', seat: 'Brunswick', district: 1, region: 'SE' },
 ];
 
 export const ZIP_LOOKUP: Record<string, string> = {
